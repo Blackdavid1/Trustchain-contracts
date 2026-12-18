@@ -419,3 +419,6 @@ Built with ❤️ by the Trustchain Team | Powered by Stellar Soroban
 
 <!-- handsoff-issue-211 -->
 - #211: Persist the checked final liability total for escrow batches
+
+<!-- handsoff-issue-213 -->
+- #213: Publish peer confirmation events from the applied proposals
